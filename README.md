@@ -93,9 +93,11 @@ These examples are available in the 'examples' folder.
 ### Hello World
 This code simply outputs "Hello World" to the console.
 
-<img src= "images/readme_hello_world.png" alt="hello-world-example" style="border: 2px solid black;">
+![Hello World](images/readme_hello_world_light.png#gh-light-mode-only)
+![Hello World Dark](images/readme_hello_world.png#gh-dark-mode-only)
 
 ### Euclidian Greatest Common Divisor
 This program ouputs the greatest common divisor of two integer inputs.
 
-<img src= "images/readme_gcd.png" alt="hello-world-example" style="border: 2px solid black;">
+![GCD](images/readme_gcd_light.png#gh-light-mode-only)
+![GCD Dark](images/readme_gcd.png#gh-dark-mode-only)

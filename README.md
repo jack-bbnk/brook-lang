@@ -93,9 +93,9 @@ These examples are available in the 'examples' folder.
 ### Hello World
 This code simply outputs "Hello World" to the console.
 
-![Hello World](/images/readme_hello_world.png)
+<img src= "images/readme_hello_world.png" alt="hello-world-example" style="border: 2px solid black;">
 
 ### Euclidian Greatest Common Divisor
 This program ouputs the greatest common divisor of two integer inputs.
 
-![GCD](/images/readme_gcd.png)
+<img src= "images/readme_gcd.png" alt="hello-world-example" style="border: 2px solid black;">

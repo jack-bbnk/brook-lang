@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brook-lang"
+version = "0.1.0"
+authors = [
+  { name="Jack Brooksbank", email="jackshank227@gmail.com" },
+]
+description = "Brook Programming Language"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0.0",
+]
+
+[project.scripts]
+brook = "brook.cli:main"
